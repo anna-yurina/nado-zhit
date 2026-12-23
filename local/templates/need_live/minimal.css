@@ -1,0 +1,57 @@
+/* Скандинавский минимализм */
+:root {
+    --paper: #fff;
+    --surface: #f3f4f2;
+    --pine: #282e2b;
+    --leaf: #436153;
+    --accent: #527362;
+    --gold: #708578;
+    --ink: #282e2b;
+    --muted: #57665f;
+    --line: #dce2dd;
+    --serif: var(--sans);
+    --shadow: none;
+    --radius: 0;
+}
+
+.mainpage-hero { justify-content: flex-start; padding: 0; background-position: 70% center; }
+.mainpage-hero::before { background: #d3e2d638; backdrop-filter: saturate(.65); }
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-self: stretch;
+    width: 52%;
+    padding: clamp(32px, 6vw, 106px);
+    background: var(--paper);
+    text-align: left;
+    box-shadow: none;
+    border-radius: 0;
+}
+
+.hero-content::before, .hero-content::after, .hero-menu a + a::before,
+.section-card img + .section-content::before { content: none; }
+.hero-title { font-weight: 300; letter-spacing: -.055em; font-size: clamp(3rem, 6.7vw, 7rem); padding: 0; }
+.hero-subtitle { font-style: normal; font-size: 1.15rem; margin-inline: 0; padding: 0; }
+.hero-menu { display: grid; grid-template-columns: repeat(2, 1fr); gap: 0 18px; padding: 0; border: 0; background: none; }
+.hero-menu a, .hero-menu a:visited {
+    color: var(--pine);
+    border-top: 1px solid var(--line);
+    padding: 14px 0;
+    justify-content: flex-start;
+}
+.hero-menu a:hover { color: var(--leaf); }
+.hero-menu a::after { inset: -1px 0 auto; transform-origin: left; }
+#header, #top-menu { background: white; border-top: 0; }
+#header #slogan { font-style: normal; }
+#workarea-inner > h5 { font-weight: 300; background: none; padding-bottom: 0; }
+#content .section-card { border-color: transparent; }
+.section-card .section-title { margin-top: 16px; }
+#content .news-detail { font-size: 1.1rem; }
+#footer { border-top: 0; }
+@media (max-width: 760px) {
+    .mainpage-hero { padding-top: min(27svh, 50vw); background-size: 100% auto; background-position: top; background-color: white; }
+    .hero-content { width: 100%; max-width: none; padding: 28px 7vw 68px; }
+    .hero-title { font-size: clamp(2.6rem, 13vw, 4rem); }
+    .hero-subtitle { margin-bottom: 24px; }
+}

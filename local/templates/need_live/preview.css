@@ -1,0 +1,63 @@
+/* Общие настройки поверх базовой изумрудной темы. */
+:root {
+    --surface: white;
+    --radius: 10px;
+    --footer: var(--pine);
+    --accent: var(--pine);
+}
+
+#design-picker {
+    position: fixed;
+    right: max(14px, env(safe-area-inset-right));
+    bottom: max(14px, env(safe-area-inset-bottom));
+    z-index: 1000;
+    appearance: none;
+    width: auto;
+    max-width: calc(100vw - 28px);
+    height: 42px;
+    padding: 0 34px 0 38px;
+    border: 1px solid var(--line);
+    border-radius: 24px;
+    background:
+        radial-gradient(circle at 20px 50%, var(--accent) 6px, transparent 7px),
+        url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 12 7'%3E%3Cpath d='M1 1l5 5 5-5' fill='none' stroke='%23768080' stroke-width='1.6'/%3E%3C/svg%3E") right 14px center / 12px no-repeat,
+        var(--surface);
+    color: var(--ink);
+    box-shadow: 0 3px 22px #0002;
+    font: 500 14px/1.3 "Segoe UI", system-ui, sans-serif;
+    cursor: pointer;
+}
+
+#design-picker:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+#design-picker option { background: var(--surface); color: var(--ink); }
+#header, #top-menu, .author-links a:hover { background: var(--surface); }
+#logo img { mix-blend-mode: multiply; }
+.hero-subtitle { color: var(--muted); }
+#content .section-card, .news-list:not(.d-flex) > .news-item:not(:empty),
+#content .comment-form, #content .comment-item {
+    background: var(--surface);
+    border-radius: var(--radius);
+}
+
+#content .comment-form :is(input[type="text"], textarea):focus,
+#content .search-page input.search-suggest:focus { background: var(--surface); }
+#footer { background: var(--footer); }
+#copyright p + p { color: inherit; opacity: .85; }
+
+@media (max-width: 1000px) {
+    #footer { padding-bottom: calc(70px + env(safe-area-inset-bottom)); }
+}
+
+@media (max-width: 680px) {
+    .hero-menu a { padding-inline: 8px; }
+    #design-picker {
+        width: 44px;
+        height: 44px;
+        padding: 0;
+        color: transparent;
+        background: var(--surface) url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 24 24' stroke='%23828e86' stroke-width='1.8'%3E%3Cpath d='M12 22a10 10 0 1 1 10-10c0 3-2 4-5 4h-3a2 2 0 0 0-1.6 3.2Q14.4 22 12 22Z'/%3E%3Cpath d='M6.5 13h.1M8 8h.1M13 6h.1M17.5 10h.1' stroke-width='3' stroke-linecap='round'/%3E%3C/svg%3E") center / 24px no-repeat;
+        font-size: 16px;
+    }
+}
+
+@media print { #design-picker { display: none; } }

@@ -1,0 +1,76 @@
+/* Современная классика */
+:root {
+    --paper: #fcfaf7;
+    --surface: #fff;
+    --pine: #772f42;
+    --leaf: #54172a;
+    --gold: #ba9a67;
+    --ink: #222;
+    --muted: #655b58;
+    --line: #ded8d2;
+    --radius: 0;
+    --shadow: none;
+    --serif: "Times New Roman", Times, serif;
+}
+
+.mainpage-hero { padding: 0; background-position: center 70%; }
+.mainpage-hero::before { background: #59212b1c; backdrop-filter: saturate(.5); }
+.hero-content {
+    display: flex;
+    flex-direction: column;
+    align-self: stretch;
+    max-width: none;
+    padding: 0;
+    background: none;
+    border-radius: 0;
+    box-shadow: none;
+}
+.hero-content::before, .hero-content::after, .hero-menu a + a::before { content: none; }
+.hero-title {
+    background: var(--paper);
+    border-top: 7px solid var(--pine);
+    padding-top: clamp(26px, 4vw, 64px);
+    color: var(--ink);
+    font-size: clamp(3.2rem, 9.5vw, 9rem);
+    letter-spacing: -.055em;
+    font-weight: bold;
+}
+.hero-subtitle {
+    max-width: none;
+    background: var(--paper);
+    color: var(--pine);
+    margin: 0 0 auto;
+    padding: 14px 18px clamp(28px, 4vw, 64px);
+    font: 500 clamp(.78rem, 1.2vw, 1rem)/1.6 var(--sans);
+    text-transform: uppercase;
+    letter-spacing: .16em;
+    border-bottom: 3px double var(--gold);
+}
+.hero-menu {
+    background: var(--paper);
+    border-top: 4px solid var(--pine);
+    margin-top: 32svh;
+    padding-block: 24px 70px;
+}
+.hero-menu a, .hero-menu a:visited { color: var(--ink); font: 1.32rem/1.2 var(--serif); }
+.hero-menu a:hover { color: var(--pine); }
+#header, #top-menu { background: var(--paper); }
+#workarea-inner > h5 {
+    background: none;
+    color: var(--ink);
+    font-weight: bold;
+    border-bottom: 3px double var(--gold);
+}
+#content .section-card, .news-list:not(.d-flex) > .news-item:not(:empty) {
+    background: transparent;
+    border-width: 2px 0 0;
+    border-color: var(--pine);
+    box-shadow: none;
+}
+.section-card .section-title, #content .news-item b { font-weight: bold; }
+#content .news-detail img.detail_picture, .author-section .author-photo,
+#content .news-item > :is(img.preview_picture, a:has(> img.preview_picture)) { border-radius: 0; }
+@media (max-width: 680px) {
+    .hero-menu { margin-top: 24svh; padding-block: 12px 66px; }
+    .hero-menu a, .hero-menu a:visited { font-size: 1.1rem; }
+}

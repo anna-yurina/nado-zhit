@@ -16,6 +16,7 @@ $APPLICATION->SetAdditionalCSS(SITE_TEMPLATE_PATH."/css/mainpage.css");
             <a href="/romans/">Романы</a>
             <a href="/my_world/">Мой мир</a>
             <a href="/lived/">Прожито</a>
+            <a href="/vse-zhivi/">Все живы</a>
             <a href="/guest_album/">Альбом для гостей</a>
         </nav>
     </div>

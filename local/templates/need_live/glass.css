@@ -1,0 +1,50 @@
+/* Прозрачное стекло */
+:root {
+    --paper: #f4f8f7;
+    --surface: #ffffffd9;
+    --pine: #183e35;
+    --leaf: #236657;
+    --gold: #79afa2;
+    --ink: #203d38;
+    --muted: #395c55;
+    --line: #c3ded8;
+    --radius: 24px;
+    --shadow: 0 14px 40px #24483e10;
+    --serif: var(--sans);
+    --footer: #24483e;
+    --accent: #318578;
+}
+body { background: linear-gradient(138deg, #d3ebe6, var(--paper) 42%, #d2e8e4) fixed; }
+.mainpage-hero::before { background: linear-gradient(140deg, #afdace26, #0d493957); }
+.hero-content {
+    background: linear-gradient(120deg, #ffffffca, #e0f9f3a8);
+    backdrop-filter: blur(22px) saturate(1.25);
+    border: 1px solid #ffffffcf;
+    border-radius: 36px;
+    box-shadow: 0 28px 80px #072c2844, inset 0 1px 5px #fff8;
+    padding: clamp(48px, 7vw, 92px) 24px clamp(24px, 4vw, 44px);
+}
+.hero-content::before, .hero-content::after, .hero-menu a + a::before,
+.hero-menu a::after { content: none; }
+.hero-title { font-weight: 600; letter-spacing: -.055em; }
+.hero-subtitle { color: var(--pine); font-weight: 400; font-style: normal; font-size: clamp(1rem, 2vw, 1.35rem); }
+.hero-menu { gap: 8px; background: none; border: 0; padding: 0; }
+.hero-menu a, .hero-menu a:visited {
+    padding-inline: clamp(8px, 1.3vw, 22px);
+    border-radius: 28px;
+    background: #ffffffad;
+    color: var(--pine);
+    box-shadow: inset 0 0 0 1px #fffa;
+}
+.hero-menu a:hover, .hero-menu a:focus-visible { background: var(--pine); color: white; }
+#header { background: #ffffff6b; border-top: 0; }
+#header #slogan { font-style: normal; }
+#top-menu { background: #ffffff91; }
+#workarea-inner > h5 { font-weight: 600; background: none; padding: 0; }
+#content .section-card, #content .comment-form, #content .comment-item,
+.news-list:not(.d-flex) > .news-item:not(:empty) { border-color: white; }
+#content :is(.comment-form, .search-page) input[type="submit"] { border-radius: 24px; }
+@media (max-width: 680px) {
+    .hero-content { padding-inline: 14px; border-radius: 26px; }
+    .hero-title { padding: 0; }
+}

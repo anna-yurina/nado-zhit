@@ -1,0 +1,48 @@
+/* Старая рукопись */
+:root {
+    --paper: #f6f0e4;
+    --surface: #fffaf0;
+    --pine: #853e37;
+    --leaf: #643027;
+    --gold: #b48b59;
+    --ink: #49382c;
+    --muted: #715746;
+    --line: #d9c6a9;
+    --footer: #49382c;
+    --serif: "Palatino Linotype", Palatino, Georgia, serif;
+    --sans: var(--serif);
+    --shadow: 0 5px 16px #56320e0c;
+    --radius: 2px;
+    --grain: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='170' height='170'%3E%3Cfilter id='n'%3E%3CfeTurbulence baseFrequency='.72' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Cpath fill='%23784111' opacity='.14' filter='url(%23n)' d='M0 0h170v170H0z'/%3E%3C/svg%3E");
+}
+
+body { background-image: var(--grain); }
+.mainpage-hero::before { background: #59360e54; backdrop-filter: sepia(.65); }
+.hero-content {
+    background: var(--grain), radial-gradient(ellipse, #fffaf0 20%, #f5e9d1 80%, #e1ca9f);
+    border-radius: 2px;
+    box-shadow: 0 1px #b19d7f, 0 5px #f4e3bf, 0 6px #b19d7f, 0 10px #e4d3b3, 0 26px 52px #32160066;
+}
+
+.hero-content::after { inset: 14px; border: 4px double var(--gold); border-radius: 0; }
+.hero-title { color: var(--ink); font-style: italic; }
+.hero-subtitle { margin-bottom: 24px; }
+.hero-menu {
+    margin: 0 6% 22px;
+    padding: 12px 0;
+    background: none;
+    border-top: 1px solid var(--gold);
+}
+.hero-menu a, .hero-menu a:visited { color: var(--pine); font-size: 1.15rem; padding-inline: 1.15vw; }
+.hero-menu a:hover { color: var(--ink); }
+#header { border-top: 5px double var(--gold); }
+#workarea-inner > h5 { font-style: italic; color: var(--ink); }
+#content .news-detail img.detail_picture, .author-section .author-photo {
+    border: 5px solid var(--surface);
+    outline: 1px solid var(--gold);
+    border-radius: 0;
+}
+@media (max-width: 680px) {
+    .hero-menu { margin-inline: 22px; }
+    .hero-menu a, .hero-menu a:visited { font-size: 1rem; }
+}

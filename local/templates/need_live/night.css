@@ -1,0 +1,68 @@
+/* Ночной писатель */
+:root {
+    --paper: #141b25;
+    --surface: #202d3e;
+    --pine: #e5c692;
+    --leaf: #fff1cd;
+    --gold: #d1b27c;
+    --ink: #e9e4da;
+    --muted: #bec7d3;
+    --line: #39495e;
+    --shadow: 0 12px 32px #0002;
+    --footer: #101721;
+}
+
+.mainpage-hero::before {
+    background:
+        radial-gradient(ellipse at 50% 30%, #46678a70, transparent 56%),
+        linear-gradient(#071226ec, #102641bc 62%, #09121bea);
+    backdrop-filter: grayscale(1);
+}
+
+.hero-content {
+    background: transparent;
+    border-radius: 0;
+    box-shadow: none;
+    padding: 36px 0;
+}
+
+.hero-content::after { content: none; }
+.hero-content::before {
+    width: 140px;
+    height: 75px;
+    margin-bottom: 24px;
+    background: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 140 75' fill='%23f8dda6'%3E%3Cpath d='M77 9a29 29 0 1 0 21 41A32 32 0 0 1 77 9Z'/%3E%3Cpath id='star' d='m94 16 2 7 6 2-6 2-2 7-2-7-6-2 6-2z'/%3E%3Cuse href='%23star' transform='translate(-31 27) scale(.6)'/%3E%3Ccircle cx='116' cy='43' r='1.5'/%3E%3Ccircle cx='32' cy='22' r='1'/%3E%3Ccircle cx='105' cy='12' r='1'/%3E%3C/svg%3E") center / contain no-repeat;
+    filter: drop-shadow(0 0 14px #ffe4a582);
+}
+.hero-title { color: #fff4db; text-shadow: 0 0 42px #f4d19740; }
+.hero-subtitle { color: #e8e4de; }
+.hero-menu {
+    border: 1px solid #d1b27c66;
+    border-radius: 12px;
+    background: #101b2ccf;
+    backdrop-filter: blur(12px);
+    padding-block: 14px;
+}
+.hero-menu a, .hero-menu a:visited { color: var(--pine); }
+.hero-menu a:hover { color: white; }
+#header { background: var(--paper); border-top-color: var(--gold); }
+#logo img {
+    /* Белый фон логотипа после инверсии сливается с тёмной шапкой. */
+    filter: invert(1) grayscale(1) brightness(2.4) sepia(.35);
+    mix-blend-mode: screen;
+}
+#content .breadcrumb-separator { color: var(--gold); }
+#content .article-content, #content .article-content p,
+#content .comments-list, #content .mfeedback { color: var(--ink); }
+#content .author-links a, #content .pagination a, #content .map-columns a {
+    background: var(--surface);
+    color: var(--pine);
+}
+#content .pagination :is(a:hover, .active), #content .nav-current-page,
+#content :is(.comment-form, .search-page) input[type="submit"] {
+    background: var(--pine);
+    color: var(--paper);
+}
+#content .comment-form :is(input[type="text"], textarea),
+#content .search-page input.search-suggest { border-color: #63748b; color-scheme: dark; }
+#content .comment-form .mf-req, #content .errortext { color: #ffada8; }

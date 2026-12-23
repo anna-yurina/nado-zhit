@@ -40,4 +40,12 @@ $arUrlRewrite = array(
             'PATH' => '/lived/index.php',
             'SORT' => 100,
         ),
+    5 =>
+        array(
+            'CONDITION' => '#^/vse-zhivi/#',
+            'RULE' => '',
+            'ID' => 'bitrix:news',
+            'PATH' => '/vse-zhivi/index.php',
+            'SORT' => 100,
+        ),
 );

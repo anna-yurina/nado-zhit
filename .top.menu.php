@@ -31,6 +31,14 @@ $aMenuLinks = Array(
     ),
 
     Array(
+        "Все живы",
+        "vse-zhivi/",
+        Array(),
+        Array(),
+        ""
+    ),
+
+    Array(
         "Альбом для гостей",
         "guest_album/",
         Array(),

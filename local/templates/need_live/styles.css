@@ -95,7 +95,7 @@ table.data-table tr.alt-row { background-color: #F0F0F0; }
 	text-decoration: none;
 	font-weight: bold;
 	font-size: 16px;
-	padding: 10px 20px;
+	padding: 10px 8px;
 	border-radius: 6px;
 	background-color: rgba(255, 255, 255, 0.7); /* полупрозрачный белый фон */
 	color: #000;

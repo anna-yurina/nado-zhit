@@ -1,0 +1,31 @@
+/* Осенний лес */
+:root {
+    --pine: #633e2b;
+    --leaf: #984820;
+    --gold: #c18a51;
+    --paper: #fbf5ea;
+    --surface: #fffcf5;
+    --ink: #442d22;
+    --muted: #78553f;
+    --line: #ead9bf;
+    --radius: 18px;
+    --shadow: 0 12px 36px #65310d0e;
+    --accent: #b65b2b;
+    --sprig: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 120 70'%3E%3Cpath d='M6 62Q45 57 108 9' fill='none' stroke='%23784a24' stroke-width='2'/%3E%3Cpath fill='%23b85c26' d='M29 56Q7 51 9 23Q33 35 29 56M49 49Q62 39 85 54Q61 67 49 49M79 29Q89 8 116 5Q104 28 79 29'/%3E%3Cpath fill='%23d69940' d='M52 45Q28 40 39 7Q56 24 52 45M71 36Q96 19 115 37Q83 48 71 36'/%3E%3Cpath fill='%23884621' d='M70 33Q59 20 73 1Q84 16 70 33M19 60Q36 49 52 66Q32 72 19 60'/%3E%3C/svg%3E");
+}
+
+.mainpage-hero::before {
+    background: linear-gradient(125deg, #ac581d40, #521a0b45);
+    backdrop-filter: sepia(.8) saturate(1.9) hue-rotate(-19deg);
+}
+.hero-content { background: #fff8eaf5; border-radius: 38px; box-shadow: 0 20px 70px #5324084d; }
+.hero-content::before { width: 100px; height: 60px; background: var(--sprig) center / contain no-repeat; }
+.hero-content::after { content: none; }
+.hero-title { font-style: italic; }
+.hero-menu { background: linear-gradient(110deg, #713819, #9b4b22, #713819); border: 0; padding-block: 18px; }
+.hero-menu a + a::before { border-radius: 100% 0; width: 7px; height: 7px; background: #f2c78f; }
+#header { border-top-color: var(--accent); }
+#workarea-inner > h5 { background: var(--sprig) left bottom / 52px auto no-repeat; padding-bottom: 44px; }
+#content .section-link img.preview_picture { border-radius: 12px; }
+.author-section .author-photo { border-radius: 48% 48% 12px 12px; }
+@media (max-width: 680px) { .hero-content { border-radius: 24px; } }
